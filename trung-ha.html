@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trung &amp; Hà · 15.01.2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;500&family=Great+Vibes&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: dịu dàng, trang trọng, nhiều khoảng thở
+   IDEA: tấm thiệp giấy in của hai bạn, mở ra thành một cuộn thiệp dài trên điện thoại
+   PICTURE: ảnh cưới biển + mảng màu nước xanh + hoa vẽ nét mảnh
+   COLOUR/TYPE: trắng, xanh navy #23506b, màu nước #a9cdea; Cormorant Garamond + Dancing Script
+   LAYOUT: một cột 480px như tấm thiệp, ngoài là nền xanh rất nhạt */
+:root{color-scheme:light;--bg:#eef5fb;--paper:#fff;--ink:#23506b;--ink2:#3f6b85;--wash:#a9cdea;--soft:#f3f8fc;--line:#c9dcea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+.card{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(35,80,107,.12);position:relative;overflow:hidden}
+.cap{font-weight:500;text-transform:uppercase;letter-spacing:.08em}
+.scr{font-family:"Dancing Script",cursive}
+.gv{font-family:"Great Vibes",cursive}
+.sans{font-family:"Be Vietnam Pro",system-ui,sans-serif}
+.sec{padding:56px 28px;text-align:center;position:relative}
+.h2{font-size:34px;line-height:1.1;margin:0 0 6px;font-weight:500}
+.wash{position:absolute;pointer-events:none;z-index:0}
+.fl{stroke:var(--ink);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 26px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font:500 15px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:#fff;color:var(--ink)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--wash);outline-offset:3px}
+html.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- SVG dùng chung: hoa nét mảnh + màu nước -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="wc" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="3" seed="7"/>
+      <feDisplacementMap in="SourceGraphic" scale="70"/>
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="wc2" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="3"/>
+      <feDisplacementMap in="SourceGraphic" scale="40"/>
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <symbol id="wsh" viewBox="0 0 400 260">
+      <g filter="url(#wc)">
+        <path d="M60 120 C70 50 190 30 260 48 C340 66 370 110 350 160 C330 215 220 230 140 214 C70 200 52 170 60 120Z" fill="#a9cdea" opacity=".55"/>
+        <path d="M110 90 C160 60 260 70 300 100 C330 125 300 180 230 186 C160 192 90 160 110 90Z" fill="#8fbde2" opacity=".35"/>
+      </g>
+      <g filter="url(#wc2)"><path d="M80 150 C120 110 250 120 320 140 C300 190 200 200 120 190Z" fill="#cfe3f3" opacity=".6"/></g>
+    </symbol>
+    <symbol id="flw" viewBox="0 0 130 270">
+      <g class="fl">
+        <path d="M62 92 C58 140 64 196 56 266"/>
+        <path d="M60 182 C34 166 22 146 22 122 C42 134 54 154 60 182"/>
+        <path d="M60 182 C46 164 36 150 22 122"/>
+        <path d="M61 128 C74 120 84 108 90 94"/>
+        <path d="M90 94 C80 84 82 70 91 64 C100 69 101 83 93 94 Z"/>
+        <path d="M91 64 C90 74 91 84 92 94"/>
+        <g transform="translate(62 62)">
+          <path d="M0 0 C-14 -10 -20 -34 -8 -44 C2 -50 10 -38 6 -22 C4 -12 2 -6 0 0"/>
+          <path d="M0 0 C-14 -10 -20 -34 -8 -44 C2 -50 10 -38 6 -22 C4 -12 2 -6 0 0" transform="rotate(72)"/>
+          <path d="M0 0 C-14 -10 -20 -34 -8 -44 C2 -50 10 -38 6 -22 C4 -12 2 -6 0 0" transform="rotate(144)"/>
+          <path d="M0 0 C-14 -10 -20 -34 -8 -44 C2 -50 10 -38 6 -22 C4 -12 2 -6 0 0" transform="rotate(216)"/>
+          <path d="M0 0 C-14 -10 -20 -34 -8 -44 C2 -50 10 -38 6 -22 C4 -12 2 -6 0 0" transform="rotate(288)"/>
+          <path d="M-3 -14 L-4 -24 M3 -14 L5 -23 M0 -15 L0 -26 M-6 -10 L-12 -18 M6 -10 L12 -17"/>
+          <circle r="5"/>
+        </g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===== BÌA ===== -->
+<style>
+#cover{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;justify-content:center;transition:transform 1.1s cubic-bezier(.7,0,.2,1),opacity 1.1s}
+#cover.gone{transform:translateY(-100%);opacity:.6;pointer-events:none}
+#cover .in{width:100%;max-width:480px;background:#fff;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;overflow:hidden}
+.cv-w{width:130%;left:-15%;top:22%;height:auto}
+.cv-f{position:absolute;width:96px;right:22px;top:9%;z-index:1}
+.cv-f2{position:absolute;width:78px;left:18px;bottom:6%;transform:scaleX(-1) rotate(-8deg);z-index:1;opacity:.85}
+.std{position:relative;z-index:1;font-size:21px;letter-spacing:.12em}
+.std i{font-family:"Great Vibes";font-style:normal;font-size:30px;letter-spacing:0;text-transform:none;margin:0 6px}
+.nm{position:relative;z-index:1;white-space:nowrap;font-size:clamp(36px,11vw,56px);line-height:1;margin:22px 0 4px;font-weight:500;letter-spacing:.02em}
+.amp{font-family:"Great Vibes";font-size:44px;line-height:.6;display:block;margin:10px 0 14px}
+.dt{position:relative;z-index:1;font-size:26px;letter-spacing:.18em;margin-top:22px}
+.inv{position:relative;z-index:1;margin:34px 0 18px;font-size:19px;font-style:italic;color:var(--ink2)}
+</style>
+<div id="cover" role="dialog" aria-label="Thiệp cưới Trung &amp; Hà">
+  <div class="in">
+    <svg class="wash cv-w" viewBox="0 0 400 260"><use href="#wsh"/></svg>
+    <svg class="cv-f" viewBox="0 0 130 270"><use href="#flw"/></svg>
+    <svg class="cv-f2" viewBox="0 0 130 270"><use href="#flw"/></svg>
+    <div class="std cap">Save <i>the</i> Date</div>
+    <div class="nm cap">Trung Trần<span class="amp">&amp;</span>Hà Trương</div>
+    <div class="dt">15 . 01 . 2027</div>
+    <div class="inv">Trân trọng kính mời Quý khách<br>đến chung vui cùng gia đình chúng tôi</div>
+    <button class="btn" id="openBtn" style="position:relative;z-index:1">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7l9 6 9-6M3 7v11h18V7H3z"/></svg>Mở thiệp
+    </button>
+  </div>
+</div>
+
+<main class="card" id="card">
+
+<!-- ===== ẢNH MỞ ĐẦU ===== -->
+<style>
+.hero{position:relative;height:min(100svh,780px);min-height:560px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 45%,rgba(255,255,255,.92) 88%,#fff)}
+.hero .tx{position:absolute;left:0;right:0;bottom:34px;z-index:1;text-align:center}
+.hero .big{font-family:"Great Vibes";font-size:64px;line-height:1}
+.hero .sub{font-family:"Dancing Script";font-size:22px;color:var(--ink2)}
+</style>
+<section class="hero">
+  <img src="anh2.jpg" alt="Trung và Hà nắm tay dạo bước trên biển">
+  <div class="tx">
+    <div class="big">Trung &amp; Hà</div>
+    <div class="sub">we are getting married</div>
+  </div>
+</section>
+
+<!-- ===== BÁO TIN ===== -->
+<style>
+.par{display:grid;grid-template-columns:1fr 70px 1fr;align-items:start;gap:6px;font-size:15px;line-height:1.45}
+.par .t{font-size:14px;letter-spacing:.1em;color:var(--ink2);margin-bottom:6px}
+.par b{display:block;font-weight:600;font-size:14.5px;text-transform:uppercase;letter-spacing:.01em}
+.par .ad{color:var(--ink2);font-style:italic;margin-top:6px}
+.par svg{width:62px;height:130px;margin-top:-6px}
+.ann{margin:30px 0 8px;font-size:18px}
+.ann strong{font-weight:600;letter-spacing:.05em}
+.names{position:relative;padding:34px 0 26px}
+.names .wash{width:118%;left:-9%;top:2%}
+.names .n{position:relative;z-index:1;white-space:nowrap;font-size:clamp(36px,11vw,54px);line-height:1;font-weight:500}
+.names .r{position:relative;z-index:1;font-family:"Dancing Script";font-size:20px;color:var(--ink2);display:block}
+.names .r1{text-align:left;padding-left:16%;margin-top:4px}
+.names .r2{text-align:right;padding-right:18%;margin-bottom:4px}
+.heart{position:relative;z-index:1;width:46px;margin:8px auto 0;display:block}
+</style>
+<section class="sec rv">
+  <div class="par">
+    <div><div class="t cap">Ông · Bà</div><b>Trần Đình Vũ</b><b>Lê Thị Bích Liễu</b><div class="ad">Xã Vĩnh Hựu<br>Tỉnh Đồng Tháp</div></div>
+    <svg viewBox="0 0 130 270"><use href="#flw"/></svg>
+    <div><div class="t cap">Ông · Bà</div><b>Trương Quang Bảo</b><b>Nguyễn Thị Hoa</b><div class="ad">Phường Tây Thạnh<br>TP. Hồ Chí Minh</div></div>
+  </div>
+  <p class="ann">Trân trọng báo tin <strong class="cap">Lễ Thành Hôn</strong> của con chúng tôi</p>
+  <div class="names">
+    <svg class="wash" viewBox="0 0 400 260"><use href="#wsh"/></svg>
+    <div class="n cap">Trung Trần</div>
+    <span class="r r1">Quý Nam</span>
+    <svg class="heart" viewBox="0 0 48 40" fill="none" stroke="#23506b" stroke-width="2.2" stroke-linecap="round"><path d="M24 36 C10 26 3 18 4 11 C5 4 13 1 18 5 C21 7 23 10 24 13 C25 10 27 7 30 5 C35 1 43 4 44 11 C45 18 38 26 24 36Z"/></svg>
+    <span class="r r2">Trưởng Nữ</span>
+    <div class="n cap">Hà Trương</div>
+  </div>
+</section>
+
+<!-- ===== ẢNH CHÂN DUNG ===== -->
+<style>
+.arch{width:78%;margin:0 auto;aspect-ratio:3/4;border-radius:999px 999px 14px 14px;overflow:hidden;border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 14px 40px rgba(35,80,107,.15)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.quote{margin:26px auto 0;max-width:340px;font-family:"Dancing Script";font-size:22px;line-height:1.45;color:var(--ink2)}
+</style>
+<section class="sec rv" style="padding-top:20px;background:linear-gradient(#fff,var(--soft))">
+  <div class="arch"><img src="anh3.jpg" alt="Chân dung Trung và Hà"></div>
+  <p class="quote">Từ hôm nay, chúng mình chính thức về chung một nhà.</p>
+</section>
+
+<!-- ===== THỜI GIAN & ĐỊA ĐIỂM ===== -->
+<style>
+.lead{font-size:17px;letter-spacing:.06em;color:var(--ink2)}
+.tl{list-style:none;margin:26px auto 30px;padding:0;max-width:340px;text-align:left}
+.tl li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.tl .h{font-size:30px;font-weight:500;white-space:nowrap}
+.tl .e{font-size:19px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.tl .e small{display:block;text-transform:none;letter-spacing:0;font-weight:400;font-style:italic;font-size:16px;color:var(--ink2)}
+.db{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin:8px 0 4px}
+.db span{font-size:18px;letter-spacing:.12em;text-transform:uppercase;border-block:1px solid var(--line);padding:6px 0}
+.db b{font-size:64px;font-weight:500;line-height:1}
+.lun{font-style:italic;color:var(--ink2);margin:6px 0 26px}
+.cal{max-width:320px;margin:0 auto 30px;font-family:"Be Vietnam Pro",sans-serif;font-size:13px}
+.cal .mt{font-family:"Cormorant Garamond";font-size:20px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .g div{aspect-ratio:1;display:grid;place-items:center;border-radius:50%;color:var(--ink2)}
+.cal .g .w{font-weight:500;color:var(--ink);aspect-ratio:auto;padding-bottom:4px}
+.cal .g .on{background:var(--ink);color:#fff;font-weight:500;position:relative}
+.cal .g .on::after{content:"♥";position:absolute;top:-9px;right:-4px;color:#7fb3dc;font-size:13px}
+.place{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin:0 auto 28px;max-width:360px}
+.place .pn{font-size:36px;font-weight:500;line-height:1.1}
+.place .pa{font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin:6px 0 16px;color:var(--ink2)}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:0 auto}
+.cd div{border:1px solid var(--line);border-radius:12px;padding:10px 0 6px}
+.cd b{display:block;font-size:30px;font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd small{font-family:"Be Vietnam Pro";font-size:12px;color:var(--ink2)}
+</style>
+<section class="sec rv" style="background:var(--soft)">
+  <h2 class="h2 cap">Hôn lễ</h2>
+  <div class="lead">được cử hành tại tư gia</div>
+  <ul class="tl">
+    <li><span class="h">09:30</span><span class="e">Lễ Thành Hôn<small>Làm lễ gia tiên, ra mắt hai họ</small></span></li>
+    <li><span class="h">10:00</span><span class="e">Tiệc cưới<small>Chung vui cùng gia đình</small></span></li>
+  </ul>
+  <div class="db"><span>Thứ Sáu</span><b>15</b><span>01 · 2027</span></div>
+  <div class="lun">(Nhằm Mùng 8 tháng Chạp năm Bính Ngọ)</div>
+  <div class="cal" aria-label="Lịch tháng 1 năm 2027">
+    <div class="mt">Tháng 01 · 2027</div>
+    <div class="g" id="cal"></div>
+  </div>
+  <div class="place">
+    <div class="scr" style="font-size:20px;color:var(--ink2)">Tại</div>
+    <div class="pn">Tư Gia Nhà Trai</div>
+    <div class="pa">Xã Vĩnh Hựu, Tỉnh Đồng Tháp</div>
+    <a class="btn" href="https://maps.app.goo.gl/QLQxjTQMxdGFBNSX6" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chỉ đường
+    </a>
+  </div>
+  <div class="scr" style="font-size:22px;margin-bottom:12px">Đếm ngược đến ngày vui</div>
+  <div class="cd" id="cd">
+    <div><b id="cdD">--</b><small>Ngày</small></div><div><b id="cdH">--</b><small>Giờ</small></div>
+    <div><b id="cdM">--</b><small>Phút</small></div><div><b id="cdS">--</b><small>Giây</small></div>
+  </div>
+</section>
+
+<!-- ===== ALBUM ===== -->
+<style>
+.alb{display:flex;align-items:center;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 28px 10px;margin:24px -28px 0;scrollbar-width:none}
+.alb::-webkit-scrollbar{display:none}
+.alb button{flex:0 0 76%;scroll-snap-align:center;border:0;padding:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;aspect-ratio:2/3;box-shadow:0 10px 28px rgba(35,80,107,.16)}
+.alb button.ls{flex-basis:90%;aspect-ratio:3/2}
+.alb img{width:100%;height:100%;object-fit:cover;display:block}
+.anav{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:16px}
+.anav .ar{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
+.dots{display:flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(14,32,44,.92);display:none;align-items:center;justify-content:center;padding:20px}
+#lb.op{display:flex}
+#lb img{max-width:100%;max-height:88vh;border-radius:10px}
+#lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer}
+</style>
+<section class="sec rv">
+  <h2 class="h2 cap">Album cưới</h2>
+  <div class="scr" style="font-size:21px;color:var(--ink2)">Khoảnh khắc của chúng mình</div>
+  <div class="alb" id="alb"></div>
+  <div class="anav"><button class="ar" id="prev" aria-label="Ảnh trước">‹</button><div class="dots" id="dots"></div><button class="ar" id="next" aria-label="Ảnh sau">›</button></div>
+</section>
+<div id="lb" role="dialog" aria-label="Xem ảnh"><button id="lbx" aria-label="Đóng">×</button><img id="lbi" alt=""></div>
+
+<!-- ===== LỜI CẢM ƠN ===== -->
+<style>
+.ty{text-align:center;padding-bottom:64px}
+.ty .ph{position:relative;height:560px;overflow:hidden}
+.ty .ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block}
+.ty .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 18%,rgba(255,255,255,0) 70%,#fff 100%)}
+.ty .tx{padding:6px 28px 0}
+.ty .q{font-family:"Dancing Script";font-size:25px;line-height:1.4}
+.ty .k{margin-top:14px;font-size:20px;letter-spacing:.2em}
+.ty .sg{font-family:"Great Vibes";font-size:46px;line-height:1;margin-top:6px}
+</style>
+<section class="ty">
+  <div class="ph"><img src="anh5.jpg" alt="Trung và Hà trên bãi biển" loading="lazy"></div>
+  <div class="tx rv">
+    <div class="q">Sự hiện diện của Quý khách<br>là niềm vinh hạnh cho gia đình chúng tôi.</div>
+    <div class="k cap">Kính mời!</div>
+    <div class="sg">Trung &amp; Hà</div>
+  </div>
+</section>
+
+<!-- nút nhạc -->
+<style>
+#mu{position:fixed;right:max(16px,calc(50vw - 240px + 16px));bottom:18px;z-index:40;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(35,80,107,.2)}
+#mu.pl svg{animation:spin 6s linear infinite}
+#mu:not(.pl)::after{content:"";position:absolute;width:30px;height:1.5px;background:var(--ink);transform:rotate(-45deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<button id="mu" aria-label="Bật/tắt nhạc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
+<audio id="au" src="nhac.mp3" loop preload="auto"></audio>
+
+</main>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const au = $('au'), mu = $('mu');
+
+  const play = () => { const p = au.play(); if (p) p.then(() => mu.classList.add('pl')).catch(() => mu.classList.remove('pl')); };
+  $('openBtn').addEventListener('click', () => {
+    $('cover').classList.add('gone');
+    document.body.style.overflow = '';
+    play();
+    setTimeout(() => { $('cover').style.display = 'none'; }, 1200);
+  });
+  document.body.style.overflow = 'hidden';
+  mu.addEventListener('click', () => { if (au.paused) play(); else { au.pause(); mu.classList.remove('pl'); } });
+
+  // Lịch tháng 1/2027, tuần bắt đầu từ Thứ Hai
+  const wd = ['T2','T3','T4','T5','T6','T7','CN'];
+  const off = (new Date(2027,0,1).getDay() + 6) % 7;
+  let ch = wd.map(w => '<div class="w">' + w + '</div>').join('');
+  for (let i = 0; i < off; i++) ch += '<div></div>';
+  for (let d = 1; d <= 31; d++) ch += '<div' + (d === 15 ? ' class="on"' : '') + '>' + d + '</div>';
+  $('cal').innerHTML = ch;
+
+  // Đếm ngược tới 09:30 ngày 15/01/2027 (giờ Việt Nam)
+  const T = new Date('2027-01-15T09:30:00+07:00').getTime();
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    let s = Math.max(0, Math.floor((T - Date.now()) / 1000));
+    $('cdD').textContent = Math.floor(s / 86400); s %= 86400;
+    $('cdH').textContent = pad(Math.floor(s / 3600)); s %= 3600;
+    $('cdM').textContent = pad(Math.floor(s / 60));
+    $('cdS').textContent = pad(s % 60);
+  };
+  tick(); setInterval(tick, 1000);
+
+  // Album
+  const pics = [
+    ['anh1.jpg','Trung và Hà nắm tay trên biển',0],
+    ['anh9.jpg','Pháo sáng trên biển lúc hoàng hôn',0],
+    ['anh4.jpg','Khoảnh khắc thân thương',0],
+    ['anh10.jpg','Tung voan cưới dưới bầu trời xanh',0],
+    ['anh8.jpg','Ôm nhau dưới bầu trời xanh',0]
+  ];
+  const alb = $('alb'), dots = $('dots');
+  alb.innerHTML = pics.map((p, i) => '<button' + (p[2] ? ' class="ls"' : '') + ' data-i="' + i + '" aria-label="Xem ảnh ' + (i + 1) + '"><img src="' + p[0] + '" alt="' + p[1] + '" loading="lazy"></button>').join('');
+  dots.innerHTML = pics.map(() => '<i></i>').join('');
+  let cur = 0;
+  const setDot = () => [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
+  const go = i => { cur = (i + pics.length) % pics.length; alb.children[cur].scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'}); setDot(); };
+  $('prev').addEventListener('click', () => go(cur - 1));
+  $('next').addEventListener('click', () => go(cur + 1));
+  alb.addEventListener('scroll', () => {
+    const c = alb.scrollLeft + alb.clientWidth / 2; let best = 0, bd = 1e9;
+    [...alb.children].forEach((el, i) => { const d = Math.abs(el.offsetLeft + el.offsetWidth / 2 - c); if (d < bd) { bd = d; best = i; } });
+    if (best !== cur) { cur = best; setDot(); }
+  }, {passive:true});
+  setDot();
+  const lb = $('lb');
+  alb.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('lbi').src = pics[b.dataset.i][0]; $('lbi').alt = pics[b.dataset.i][1]; lb.classList.add('op'); });
+  const closeLb = () => lb.classList.remove('op');
+  $('lbx').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') go(cur - 1);
+    if (e.key === 'ArrowRight') go(cur + 1);
+  });
+
+  // Hiệu ứng hiện dần khi cuộn
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
